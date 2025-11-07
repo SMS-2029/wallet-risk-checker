@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crypto Wallet Risk Checker</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; text-align: center; padding: 50px; }
+    form { background: #fff; padding: 20px; border-radius: 8px; display: inline-block; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    input[type="text"], input[type="email"] { width: 300px; padding: 10px; margin: 10px 0; border-radius: 4px; border: 1px solid #ccc; }
+    input[type="submit"] { background: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+    input[type="submit"]:hover { background: #0056b3; }
+    .donate { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>🛡️ Crypto Wallet Risk Checker</h1>
+  <p>Paste your wallet address and get a free privacy risk score in 60 seconds.</p>
+  <form action="https://hooks.zapier.com/hooks/catch/YOUR_WEBHOOK_ID/" method="POST">
+    <input type="text" name="wallet_address" placeholder="Wallet Address" required><br>
+    <input type="email" name="email" placeholder="Your Email" required><br>
+    <input type="submit" value="Check Risk">
+  </form>
+  <div class="donate">
+    <p>💡 Found this useful? <a href="https://ko-fi.com/YOUR_KOFI_USERNAME" target="_blank">Buy me a coffee</a></p>
+  </div>
+</body>
+</html>
